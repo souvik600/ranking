@@ -23,7 +23,7 @@ class TopUsersSection extends GetView<LeaderboardController> {
           : TopUserModel(rank: 3, name: "—", avatar: "", coins: "0");
 
       return Container(
-        height: 340,
+        height: 320,
         width: double.infinity,
         margin: const EdgeInsets.symmetric(horizontal: 8),
         child: Stack(
